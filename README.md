@@ -1,114 +1,63 @@
-# 💰 FinanceFlow — Personal Finance Dashboard
+# FinanceFlow — Personal Finance Dashboard
 
-An enterprise-grade full-stack web application to manage bank accounts, track spending, monitor investments, create budgets, and analyze financial health from one beautiful dashboard.
+A full-stack web application for organizing personal finances through a dashboard for accounts, transactions, budgets, investments, and financial summaries.
 
-## 🚀 Live Demo
+## Live Demo
+
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20Website-success?style=for-the-badge)](https://webfinanceflow.vercel.app/)
 
+## Features
 
-## 🚀 Features
+- **Financial dashboard** — KPI cards, charts, and budget overview
+- **Account management** — Create, edit, and track accounts
+- **Transaction tracking** — Manage transactions with filtering and category breakdowns
+- **Budget management** — Track monthly budgets and category progress
+- **Investment portfolio** — Track investments and portfolio performance
+- **Financial reports** — Visual summaries and date-range filtering
+- **Notifications** — Alerts related to budgets and spending
+- **Theme support** — Dark and light appearance
+- **Responsive interface** — Layouts for desktop, tablet, and mobile
 
-- **📊 Financial Dashboard** — KPI cards with animated counters, interactive charts, budget overview
-- **🏦 Multi-Account Management** — Create, edit, and track multiple bank accounts
-- **💸 Transaction Tracking** — Full CRUD with filtering, pagination, and category breakdown
-- **💰 Budget Management** — Monthly budgets with category-wise progress tracking
-- **📈 Investment Portfolio** — Track stocks, crypto, gold, mutual funds with P&L analysis
-- **📊 Financial Reports** — 4 interactive charts with date range selector
-- **🔔 Notifications** — Smart alerts for budget overruns, bills, and spending patterns
-- **🌙 Dark/Light Mode** — Premium dark theme with light mode toggle
-- **📱 Fully Responsive** — Mobile, tablet, and desktop layouts
-
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
-|-------|-----------|
-| Frontend | React 18, Vite, Recharts, Lucide React |
-| Styling | Vanilla CSS with Custom Properties |
+|---|---|
+| Frontend | React, Vite, Recharts, Lucide React |
+| Styling | CSS |
 | Backend | Node.js, Express.js |
-| Database | MongoDB with Mongoose |
+| Database | MongoDB, Mongoose |
 | HTTP Client | Axios |
 
-## 📂 Project Structure
-
-```
-finance-dashboard/
-├── client/                  # React frontend (Vite)
-│   ├── src/
-│   │   ├── components/      # Reusable UI, Layout, Dashboard, Chart components
-│   │   ├── context/         # UserContext, ThemeContext
-│   │   ├── pages/           # 8 page components
-│   │   ├── services/        # API service layer
-│   │   ├── App.jsx          # Root component with routing
-│   │   └── index.css        # Premium design system
-│   └── index.html
-├── server/                  # Express backend
-│   ├── controllers/         # Business logic
-│   ├── models/              # Mongoose schemas
-│   ├── routes/              # API endpoints
-│   └── utils/seedData.js    # Demo data seeder
-└── package.json             # Root workspace config
-```
-
-## 🏁 Getting Started
+## Getting Started
 
 ### Prerequisites
-- Node.js 18+
-- MongoDB (local or Atlas)
+
+- Node.js
+- npm
+- MongoDB (local instance or MongoDB Atlas)
 
 ### Installation
 
+Clone the repository and install its dependencies:
+
 ```bash
-# Install all dependencies (client + server)
+git clone https://github.com/raisarthak/Finance-Flow.git
+cd Finance-Flow
 npm install
+```
 
-# Seed the database with demo data
-npm run seed
+Start the application using the scripts configured in the project:
 
-# Start both client and server
+```bash
 npm run dev
 ```
 
-- **Frontend**: http://localhost:5173
-- **Backend API**: http://localhost:5000/api
+If the project requires environment variables, configure them in the appropriate local `.env` file. Do not commit credentials or secret keys.
 
-### Environment Variables
+## API
 
-Create `server/.env`:
-```
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/finance-dashboard
-NODE_ENV=development
-```
+The application uses an Express backend for account, transaction, budget, investment, dashboard, and notification data. Refer to the route files in the repository for the current endpoint definitions.
 
-## 📡 API Endpoints
+## License
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/users/me` | Get default user |
-| PUT | `/api/users/me` | Update profile |
-| GET/POST | `/api/accounts` | List/Create accounts |
-| PUT/DELETE | `/api/accounts/:id` | Update/Delete account |
-| GET/POST | `/api/transactions` | List/Create transactions |
-| GET | `/api/transactions/summary` | Monthly summary |
-| GET | `/api/transactions/categories` | Category breakdown |
-| GET/POST | `/api/budgets` | List/Create budgets |
-| GET | `/api/budgets/current` | Current month budget |
-| GET/POST | `/api/investments` | List/Create investments |
-| GET | `/api/investments/portfolio` | Portfolio summary |
-| GET | `/api/dashboard/summary` | Dashboard KPIs |
-| GET | `/api/dashboard/charts` | Chart data |
-| GET/POST | `/api/notifications` | List/Create notifications |
-
-## 🎨 Design
-
-- **Dark Mode Default** with glassmorphism cards and gradient accents
-- **Color Palette**: Deep navy backgrounds, emerald green (income), coral red (expenses), royal blue (primary), amber (warnings)
-- **Typography**: Inter font with modular scale
-- **Animations**: Fade-in, count-up KPIs, hover lifts, slide-in modals
-
-
-
-## 📜 License
 MIT
-"# FInanceFlow"
- 
